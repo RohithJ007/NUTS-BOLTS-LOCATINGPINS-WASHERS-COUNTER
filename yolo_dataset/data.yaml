@@ -1,0 +1,19 @@
+# YOLOv8 Dataset Configuration
+# Auto-generated for Nut & Bolt Detection
+
+# Paths
+path: C:\NUT BOLT\yolo_dataset  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/train    # validation images (using train set - YOLO will split if needed)
+
+# Classes
+names:
+  0: bolt
+  1: locatingpin
+  2: nut
+  3: washer
+
+# Number of classes
+nc: 4
+
+# Training will be done from scratch (no pretrained weights)

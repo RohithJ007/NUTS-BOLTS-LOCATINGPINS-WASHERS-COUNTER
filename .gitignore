@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# PyTorch Models (downloaded/temporary)
+yolo11n.pt
+yolo11s.pt
+yolo11m.pt
+yolo11l.pt
+yolo11x.pt
+
+# Keep trained models but ignore checkpoints
+# yolo_runs/nut_bolt_detect/weights/best.pt (KEEP THIS)
+# yolo_runs/nut_bolt_detect/weights/last.pt (KEEP THIS)
+
+# Training runs and temporary outputs
+runs/
+*.log
+
+# Data files (uncomment if images are too large for GitHub)
+# train_images/
+# test_images/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+data_summary_for_excel.csv
